@@ -184,7 +184,7 @@
                 <ul id="navMenu">
                     <li><a href="{{ route('home') }}">Início</a></li>
                     <li><a href="{{ route('sobre') }}">Sobre nós</li>
-                    <li><a href="#">Contato</a></li>
+                    <li><a href="https://web.whatsapp.com/">Contato</a></li>
                     <li><a href="{{ route('pacotes') }}">pacotes</a></li>
 
                     <li><a href="#">Reservas</a></li>

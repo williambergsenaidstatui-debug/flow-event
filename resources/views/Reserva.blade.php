@@ -267,8 +267,11 @@
         </header>
 
         <div class="main-content">
-         
-        
+            <!-- FORMULÁRIO DE RESERVA -->
+          <div class="form-section">
+        <div class="form-container">
+            <form method="POST" action="{{ route('salvar_Reserva') }}">
+                @csrf
 
                 <!-- Nome -->
                 <div>

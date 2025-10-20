@@ -686,7 +686,7 @@
                     </div>
                 </section>
 
-                <a style="margin-top: 800px" class="cta-button" href="/reserva">Reservar</a>
+                <a style="margin-top: 30px" class="cta-button" href="/reserva">Reservar</a>
             </div>
         </div>
         @endforeach
