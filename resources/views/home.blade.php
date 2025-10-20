@@ -568,7 +568,7 @@
         <div class="container hero-content">
             <h1>Viva experiências <span class="primary-color">únicas</span> com a Flow Events</h1>
             <p>Descubra os melhores eventos da sua cidade e garanta sua participação de forma rápida e segura.</p>
-            <a href="#" class="cta-button">Explorar Eventos</a>
+            <a href="#" class="cta-button">Explorar e showa Eventos</a>
         </div>
     </section>
 
